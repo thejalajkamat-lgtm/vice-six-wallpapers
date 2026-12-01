@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "sunset-riders",
+    "file": "assets/wallpapers/sunset-riders.jpg",
+    "thumb": "assets/thumbs/sunset-riders.webp",
+    "width": 736,
+    "height": 736,
+    "orientation": "square",
+    "label": "Square",
+    "kb": 90,
+    "thumb_kb": 63
+  },
+  {
+    "slug": "the-crew",
+    "file": "assets/wallpapers/the-crew.jpg",
+    "thumb": "assets/thumbs/the-crew.webp",
+    "width": 736,
+    "height": 1308,
+    "orientation": "portrait",
+    "label": "Phone",
+    "kb": 247,
+    "thumb_kb": 181
+  },
+  {
+    "slug": "ocean-drive",
+    "file": "assets/wallpapers/ocean-drive.jpg",
+    "thumb": "assets/thumbs/ocean-drive.webp",
+    "width": 736,
+    "height": 1308,
+    "orientation": "portrait",
+    "label": "Phone",
+    "kb": 154,
+    "thumb_kb": 126
+  },
+  {
+    "slug": "golden-coast",
+    "file": "assets/wallpapers/golden-coast.jpg",
+    "thumb": "assets/thumbs/golden-coast.webp",
+    "width": 736,
+    "height": 1104,
+    "orientation": "portrait",
+    "label": "Phone",
+    "kb": 242,
+    "thumb_kb": 145
+  },
+  {
+    "slug": "ocean-view",
+    "file": "assets/wallpapers/ocean-view.jpg",
+    "thumb": "assets/thumbs/ocean-view.webp",
+    "width": 736,
+    "height": 1308,
+    "orientation": "portrait",
+    "label": "Phone",
+    "kb": 140,
+    "thumb_kb": 98
+  },
+  {
+    "slug": "vice-hotel",
+    "file": "assets/wallpapers/vice-hotel.jpg",
+    "thumb": "assets/thumbs/vice-hotel.webp",
+    "width": 736,
+    "height": 1308,
+    "orientation": "portrait",
+    "label": "Phone",
+    "kb": 197,
+    "thumb_kb": 150
+  },
+  {
+    "slug": "city-overlook",
+    "file": "assets/wallpapers/city-overlook.jpg",
+    "thumb": "assets/thumbs/city-overlook.webp",
+    "width": 736,
+    "height": 414,
+    "orientation": "landscape",
+    "label": "Desktop",
+    "kb": 130,
+    "thumb_kb": 67
+  },
+  {
+    "slug": "palm-static",
+    "file": "assets/wallpapers/palm-static.jpg",
+    "thumb": "assets/thumbs/palm-static.webp",
+    "width": 735,
+    "height": 413,
+    "orientation": "landscape",
+    "label": "Desktop",
+    "kb": 41,
+    "thumb_kb": 25
+  }
+]
