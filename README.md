@@ -40,8 +40,19 @@ assets/wallpapers/      original JPGs (what visitors download)
 assets/thumbs/          WebP thumbnails used by the gallery grid
 assets/og-cover.jpg     1200 × 630 social share card
 assets/favicon.svg      VI mark
+jalaj-kamat/            separate personal site, served at /jalaj-kamat/
 .nojekyll               serve the folder as-is on GitHub Pages
 ```
+
+## Personal site (subfolder)
+
+`jalaj-kamat/` is a second, unrelated site — Jalaj Kamat's personal page —
+served by the same Pages deployment at
+<https://thejalajkamat-lgtm.github.io/vice-six-wallpapers/jalaj-kamat/>.
+
+It has its own `css/`, `js/` and `assets/`, plus a README with its content
+checklist. The gallery never loads anything from it, and its styles are scoped
+to its own page, so the two can be edited independently.
 
 ## Adding a wallpaper
 
